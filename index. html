@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION</title>
+</head>
+<body>
+     <h1> <u>REGISTRATION </u></h1>
+    <input typr="text" placeholder="EMAIL,PHONE NUMBER"><br><br>
+    <input type="text" placeholder="ROLL NUMBER" ><br><br>
+    <input type="password" placeholder="password">
+
+    <br><br> 
+    <b> SELECT YOUR CLASS</b><br>
+    <label for id="101">
+        <input type="radio" value="Class X"  name="class">Class X
+        <br>
+        <input type="radio" value="Class XII" name="class">Class XII
+    </label>
+            <br><br>
+<b>CHOOSE SCHOOL TYPE</b>
+    <select>
+<option value="NONE">NONE</option>
+<option value="PRIVATE">PRIVATE</option>
+<option value="GOVT.">GOVT.</option>
+    </select>
+<br><br>
+    <b>CHOOSE YOUR FAV SUBJECT</b>
+    <br>
+       <label for id="ENGLISH" >
+            <input type="checkbox" value="ENGLISH" name="subject" id="101">ENGLISH <br>
+       </label>
+       <label for id="HINDI">
+            <input type="checkbox" value="HINDI" name="subject" id="102">HINDI <br>
+       </label>
+       <label for id="SCIENCE">
+            <input type="checkbox" value="SCIENCE" name="subject" id="103">SCIENCE <br>
+       </label>
+       <label for id="SOCIAL SCIENCE">
+            <input type="checkbox" value="SOCIAL SCIENCE" name="subject" id="104">SOCIAL SCIENCE <br>
+       </label>
+       <label for id="MATHS">
+            <input type="checkbox" value="MATHS" name="subject" id="105">MATHS <br>
+       </label>
+       <label for id="COMPUTER">
+            <input type="checkbox" value="COMPUTER" name="subject" id="106">COMPUTER <br>
+       </label>
+       <label for id="SANSKRIT" >
+            <input type="checkbox" value="SANSKRIT" name="subject" id="107">SANSKRIT <br>
+       </label>
+       <br><br>
+       <b>SELECT YOUR STATE</b>
+       <select name="state">
+        <option value="NONE">NONE</option>
+        <option value="ANDHRA PRADESH">ANDHRA PRADESH</option>
+        <option value="ARUNACHAL PRADESH">ARUNACHAL PRADESH</option>
+        <option value="ASSAM">ASSAM</option>
+        <option value="BIHAR">BIHAR</option>
+        <option value="CHHATISGARH">CHHATISGARH</option>
+        <option value="GOA">GOA</option>
+        <option value="GUJRAT">GUJRAT</option>
+        <option value="HARYANA">HARYANA</option>
+        <option value="HIMACHAL PRADESH">HIMACHAL PRADESH</option>
+        <option value="JHARKHAND">JHARKHAND</option>
+        <option value="KARNATAK">KARNATAK</option>
+        <option value="KERALA">KERALA</option>
+        <option value="MADHYA PRADESH">MADHYA PRADESH</option>
+        <option value="MAHARASTRA">MAHARASTRA</option>
+        <option value="MANIPUR">MANIPUR</option>
+        <option value="MEGHALAYA">MEGHALAYA</option>
+        <option value="MIZORAM">MIZORAM</option>
+        <option value="NAGALAND">NAGALAND</option>
+        <option value="ODISHA">ODISHA</option>
+        <option value="PUNJAB">PUNJAB</option>
+        <option value="RAJASTHAN">RAJASTHAN</option>
+        <option value="SIKKIM">SIKKIM</option>
+        <option value="TAMIL NAIDU">TAMIL NAIDU</option>
+        <option value="TELANGANA">TELANGANA</option>
+        <option value="TRIPURA">TRIPURA</option>
+        <option value="UTTAR PRADESH">UTTAR PRADESH</option>
+        <option value="UTTARAKHAN">UTTARAKHAND</option>
+        <option value="BENGAL">WEST BENGAL</option>
+    </select>
+    <br><br>
+       <b>SELECT YOUR CITY </b>
+       <select name="city">
+        <option value="NONE">NONE</option>
+        <option value="DELHI">DELHI</option>
+        <option value="PUNE">PUNE</option>
+        <otpin value="INDORE">INDORE</otpin>
+        <option value="JABALPUR">JABALPUR</option>
+        <option value="JAIPUR">JAIPUR</option>
+        <option value="KATRA">KATRA</option>
+        <option value="SRI LANKA">SRI LANKA</option>>
+        <option value="shahdol">shahdol</option>
+
+     </select>
+     <br><br>
+     <b>FINAL RESULT</b>
+     <select name="result">
+        <option value="NONE">NONE</option>
+           <option value="PASS" >PASS</option>
+           <option value="FAIL">FAIL</option>
+     </select>
+     <br><br>
+     <textarea type="text" value="feedback" placeholder="PLEASE GIVE YOUR VALUEABLE FEEDBACK" rows="9"></textarea>
+     <br>
+
+     <input type="submit" value="submit" >
+     <br>
+     <b>RATE YOUR EXPERIENCE</b>
+     <div class="static-rating" style="color: #ffcc00; font-size: 24px;">
+  <!-- 4 Stars Out of 5 -->
+  <span>&#9733;</span>
+  <span>&#9733;</span>
+  <span>&#9733;</span>
+  <span>&#9733;</span>
+  <span style="color: #ccc;">&#9734;</span>
+</div>
+
+</body>
+</html>
