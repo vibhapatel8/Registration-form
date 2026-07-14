@@ -6,6 +6,7 @@
     <title>REGISTRATION</title>
 </head>
 <body>
+<form action="/action.php">
      <h1> <u>REGISTRATION </u></h1>
     <input typr="text" placeholder="EMAIL,PHONE NUMBER"><br><br>
     <input type="text" placeholder="ROLL NUMBER" ><br><br>
@@ -118,6 +119,6 @@
   <span>&#9733;</span>
   <span style="color: #ccc;">&#9734;</span>
 </div>
-
+       </form>
 </body>
 </html>
